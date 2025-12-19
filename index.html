@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Región Cerro de Pasco - Acceso</title>
+    <link rel="stylesheet" href="deco_login.css">
+</head>
+<body>
+
+<div class="login-container">
+    <div class="region-icons">⛰️ 🏞️ 🦙 ⛏️</div>
+    <h1>Portal de la Región Cerro de Pasco</h1>
+    <p>Acceso al sitio informativo y turístico</p>
+
+    <form id="loginForm">
+        <input type="text" id="usuario" placeholder="👤 Usuario">
+        <input type="password" id="password" placeholder="🔒 Contraseña">
+        <button type="submit">Ingresar</button>
+    </form>
+
+    <div id="mensajeError" class="mensaje error">
+        ❌ Usuario o contraseña incorrectos
+    </div>
+
+    <div id="mensajeExito" class="mensaje success">
+        ✅ Bienvenido al portal de Cerro de Pasco
+    </div>
+</div>
+
+<script>
+    // Credenciales de ejemplo
+    const USUARIO_REAL = "pasco";
+    const PASSWORD_REAL = "123456";
+
+    const form = document.getElementById("loginForm");
+    const usuario = document.getElementById("usuario");
+    const password = document.getElementById("password");
+
+    const mensajeError = document.getElementById("mensajeError");
+    const mensajeExito = document.getElementById("mensajeExito");
+
+    form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        mensajeError.style.display = "none";
+        mensajeExito.style.display = "none";
+
+        if (usuario.value === USUARIO_REAL && password.value === PASSWORD_REAL) {
+            mensajeExito.style.display = "block";
+            form.reset();
+
+            // Redirección al sitio principal
+            window.location.href = "cerro-de-pasco.html";
+        } else {
+            mensajeError.style.display = "block";
+        }
+    });
+</script>
+
+</body>
+</html>

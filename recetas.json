@@ -1,0 +1,102 @@
+{
+    "Mirador de San Francisco": {
+        "Info": {
+            "ubicacion": "Cerro de Pasco",
+            "altitud": "4,380 msnm",
+            "categoria": "Panorámico",
+            "clima": "Frío",
+            "descripcion": "Mirador natural con vistas panorámicas de la ciudad y las montañas circundantes."
+        },
+        "Datos": [
+            "Cámara fotográfica",
+            "Ropa abrigadora",
+            "Zapatos cómodos",
+            "Disfrutar de las vistas panorámicas"
+        ],
+        "Imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXi2wEyagIQsrM4KlhzhgPh7OcrzJFUpxJSQ&s",
+        "color": "#DCEFFB"
+    },
+    "Santuario de Huayllay": {
+        "Info": {
+            "ubicacion": "Huayllay, Pasco",
+            "altitud": "4,310 msnm",
+            "categoria": "Naturaleza",
+            "clima": "Frío",
+            "descripcion": "Bosque de rocas con formaciones naturales impresionantes, considerado Patrimonio Natural del Perú."
+        },
+        "Datos": [
+            "Área Natural Protegida",
+            "Formaciones rocosas únicas",
+            "Ideal para caminatas y fotografía",
+            "Fauna altoandina"
+        ],
+        "Imagen": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Santuario_Nacional_de_Huayllay_Pasco_Per%C3%BA.PNG",
+        "color": "#E8F5E9"
+    },
+    "Laguna Punrun": {
+        "Info": {
+            "ubicacion": "Cerca a Cerro de Pasco",
+            "altitud": "4,300 msnm",
+            "categoria": "Naturaleza",
+            "clima": "Frío",
+            "descripcion": "Laguna altoandina rodeada de paisajes andinos y biodiversidad."
+        },
+        "Datos": [
+            "Hábitat de aves altoandinas",
+            "Paisajes ideales para fotografía",
+            "Zona tranquila y natural"
+        ],
+        "Imagen": "https://4.bp.blogspot.com/-hu9_5NN6Bvc/WYO_pwzq90I/AAAAAAAA_G4/APxlPi_RQrAXo2G1ryywRpJ_BuUqWZH2wCLcBGAs/s640/laguna-pun-run.jpg",
+        "color": "#E1F5FE"
+    },
+    "Ciudad de Cerro de Pasco": {
+        "Info": {
+            "ubicacion": "Provincia de Pasco",
+            "altitud": "4,380 msnm",
+            "categoria": "Historia y minería",
+            "clima": "Frío",
+            "descripcion": "Una de las ciudades más altas del mundo, con una fuerte historia minera."
+        },
+        "Datos": [
+            "Centro histórico",
+            "Actividad minera tradicional",
+            "Festividades culturales"
+        ],
+        "Imagen": "https://i.pinimg.com/736x/0a/b0/aa/0ab0aa5cbcefdd83ce4ee45429c39ddb.jpg",
+        "color": "#F3E5F5"
+    },
+    "Oxapampa": {
+        "Info": {
+            "ubicacion": "Provincia de Oxapampa",
+            "altitud": "1,814 msnm",
+            "categoria": "Turismo ecológico",
+            "clima": "Templado",
+            "descripcion": "Ciudad con influencia austro-alemana, rodeada de naturaleza y reservas naturales."
+        },
+        "Datos": [
+            "Arquitectura austro-alemana",
+            "Café y lácteos artesanales",
+            "Cerca al Parque Nacional Yanachaga-Chemillén",
+            "Clima agradable todo el año"
+        ],
+        "Imagen": "https://www.shutterstock.com/image-photo/aerial-view-oxapampa-city-peru-260nw-1466746496.jpg",
+        "color": "#E3F2FD"
+    },
+    "Puente Colgante de San Francisco": {
+        "Info": {
+            "ubicacion": "Cerro de Pasco",
+            "altitud": "4,350 msnm",
+            "categoria": "Infraestructura y Turismo",
+            "clima": "Frío",
+            "descripcion": "Puente colgante histórico que conecta barrios y ofrece vistas panorámicas del río y la ciudad."
+        },
+        "Datos": [
+            "Fotografía del paisaje urbano",
+            "Experiencia histórica y cultural",
+            "Acceso a ambos lados de la ciudad",
+            "Ideal para caminatas cortas"
+        ],
+        "Imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdoVknxywM7lWlwOho0J_wd3Sv7X9xkcuoWw&s",
+        "color": "#FFE0B2"
+    }
+}

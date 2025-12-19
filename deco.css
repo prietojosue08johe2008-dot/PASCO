@@ -1,0 +1,273 @@
+/* ===============================
+    ESTILOS GENERALES
+================================ */
+body {
+    background-image: url("cerro-pasco.jpg"); /* Imagen de la región */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Fondo desenfocado */
+.fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("cerro-pasco.jpg");
+    background-size: cover;
+    filter: blur(6px) brightness(0.9);
+    z-index: -1;
+}
+
+/* ===============================
+    TÍTULO PRINCIPAL
+================================ */
+.titulo {
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 2px 2px 6px #000;
+    font-size: 42px;
+    margin: 20px 0 10px;
+}
+
+.descripcion {
+    text-align: center;
+    color: #e0e0e0;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+/* ===============================
+    CONTENEDOR PRINCIPAL
+================================ */
+.contenedor-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ===============================
+    VISTA DE CUADRÍCULA
+================================ */
+.cuadricula {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ===============================
+    TARJETAS DE LUGARES TURÍSTICOS
+================================ */
+.tarjeta {
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.35);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.tarjeta-contenido {
+    padding: 16px;
+}
+
+.tarjeta-titulo {
+    font-size: 22px;
+    margin: 0 0 10px;
+    text-align: center;
+    color: #2e7d32; /* Verde andino */
+}
+
+.tarjeta-info {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.tarjeta-descripcion {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ===============================
+    VISTA DE DETALLE
+================================ */
+.detalle {
+    display: none;
+}
+
+.contenedor-detalle {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.3);
+}
+
+/* Título detalle */
+.detalle-titulo {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #1b5e20;
+}
+
+/* Imagen detalle */
+.detalle-imagen {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* ===============================
+    SECCIONES
+================================ */
+.seccion {
+    background-color: #f1f1f1;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 22px;
+}
+
+.subtitulo {
+    font-size: 24px;
+    color: #3e2723;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Info general */
+.info-lugar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.info-item {
+    background-color: #c8e6c9;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #1b5e20;
+}
+
+/* Listas */
+.lista-datos {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-datos li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+    text-align: center;
+}
+
+/* ===============================
+    BOTONES
+================================ */
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.boton {
+    background-color: #5d4037; /* Tierra */
+    color: #ffffff;
+    border: none;
+    padding: 13px 26px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.boton:hover {
+    background-color: #3e2723;
+}
+
+.boton-volver {
+    background-color: #2e7d32;
+}
+
+.boton-volver:hover {
+    background-color: #1b5e20;
+}
+
+/* ===============================
+    ANIMACIONES
+================================ */
+.mostrar {
+    animation: aparecer 0.5s ease-in-out;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===============================
+    RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .cuadricula {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        padding: 10px;
+    }
+
+    .botones {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .boton {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    .detalle-imagen {
+        max-height: 260px;
+    }
+
+    .detalle-titulo {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cuadricula {
+        grid-template-columns: 1fr;
+    }
+
+    .detalle-imagen {
+        max-height: 200px;
+    }
+
+    .detalle-titulo {
+        font-size: 24px;
+    }
+}
